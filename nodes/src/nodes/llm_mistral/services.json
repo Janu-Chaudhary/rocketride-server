@@ -127,6 +127,7 @@
 			"enum": {
 				"mistral-5-flash": {
 					"title": "Mistral 5 Flash",
+					"deprecated": true,
 					"properties": [
 						{ "name": "modelTotalTokens", "type": "constant", "default": 1000000 },
 						{ "name": "modelOutputTokens", "type": "constant", "default": 256000 }
@@ -134,6 +135,7 @@
 				},
 				"mistral-5-nano": {
 					"title": "Mistral 5 Nano",
+					"deprecated": true,
 					"properties": [
 						{ "name": "modelTotalTokens", "type": "constant", "default": 1000000 },
 						{ "name": "modelOutputTokens", "type": "constant", "default": 256000 }
@@ -141,6 +143,7 @@
 				},
 				"mistral-large-4-0": {
 					"title": "Mistral Large 4",
+					"deprecated": true,
 					"properties": [
 						{ "name": "modelTotalTokens", "type": "constant", "default": 1000000 },
 						{ "name": "modelOutputTokens", "type": "constant", "default": 1000000 },
@@ -180,7 +183,7 @@
 				"ministral-3b-2512": {
 					"title": "Ministral 3 (3B)",
 					"properties": [
-						{ "name": "modelTotalTokens", "type": "constant", "default": 256000 },
+						{ "name": "modelTotalTokens", "type": "constant", "default": 131072 },
 						{ "name": "modelOutputTokens", "type": "constant", "default": 104857 }
 					]
 				},
@@ -202,14 +205,14 @@
 					"title": "Ministral 3B Latest",
 					"properties": [
 						{ "name": "modelTotalTokens", "type": "constant", "default": 256000 },
-						{ "name": "modelOutputTokens", "type": "constant", "default": 104857 }
+						{ "name": "modelOutputTokens", "type": "constant", "default": 131072 }
 					]
 				},
 				"mistral-medium-3-5": {
 					"title": "Mistral Medium 3.5",
 					"deprecated": true,
 					"properties": [
-						{ "name": "modelTotalTokens", "type": "constant", "default": 256000 },
+						{ "name": "modelTotalTokens", "type": "constant", "default": 262144 },
 						{ "name": "modelOutputTokens", "type": "constant", "default": 209715 },
 						{ "name": "reasoning", "type": "constant", "default": true }
 					]
@@ -267,7 +270,8 @@
 					"deprecated": true,
 					"properties": [
 						{ "name": "modelTotalTokens", "type": "constant", "default": 128000 },
-						{ "name": "modelOutputTokens", "type": "constant", "default": 40000 }
+						{ "name": "modelOutputTokens", "type": "constant", "default": 40000 },
+						{ "name": "reasoning", "type": "constant", "default": true }
 					]
 				},
 				"magistral-small-2509": {
@@ -283,14 +287,15 @@
 					"deprecated": true,
 					"properties": [
 						{ "name": "modelTotalTokens", "type": "constant", "default": 128000 },
-						{ "name": "modelOutputTokens", "type": "constant", "default": 40000 }
+						{ "name": "modelOutputTokens", "type": "constant", "default": 40000 },
+						{ "name": "reasoning", "type": "constant", "default": true }
 					]
 				},
 				"codestral-2508": {
 					"title": "Codestral",
 					"deprecated": true,
 					"properties": [
-						{ "name": "modelTotalTokens", "type": "constant", "default": 128000 },
+						{ "name": "modelTotalTokens", "type": "constant", "default": 256000 },
 						{ "name": "modelOutputTokens", "type": "constant", "default": 204800 }
 					]
 				},

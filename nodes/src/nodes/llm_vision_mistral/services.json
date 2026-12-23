@@ -143,14 +143,17 @@
 			"enum": {
 				"mistral-5-flash": {
 					"title": "Mistral 5 Flash",
+					"deprecated": true,
 					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 1000000 }]
 				},
 				"mistral-5-nano": {
 					"title": "Mistral 5 Nano",
+					"deprecated": true,
 					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 1000000 }]
 				},
 				"mistral-large-4-0": {
 					"title": "Mistral Large 4",
+					"deprecated": true,
 					"properties": [
 						{ "name": "modelTotalTokens", "type": "constant", "default": 1000000 },
 						{ "name": "modelOutputTokens", "type": "constant", "default": 128000 },
@@ -160,19 +163,19 @@
 				},
 				"mistral-small-2603": {
 					"title": "Mistral Small 4",
-					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 256000 }]
+					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 262144 }, { "name": "reasoning", "type": "constant", "default": true }]
 				},
 				"ministral-14b-2512": {
 					"title": "Ministral 3 (14B)",
-					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 256000 }]
+					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 262144 }]
 				},
 				"ministral-8b-2512": {
 					"title": "Ministral 3 (8B)",
-					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 256000 }]
+					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 262144 }]
 				},
 				"ministral-3b-2512": {
 					"title": "Ministral 3 (3B)",
-					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 256000 }]
+					"properties": [{ "name": "modelTotalTokens", "type": "constant", "default": 131072 }]
 				},
 				"mistral-large-2512": {
 					"title": "Mistral Large 3",
